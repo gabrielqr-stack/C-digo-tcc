@@ -1,0 +1,9 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7
+SALib>=1.4
+cantera>=3.0
+python-pptx>=0.6
+lxml>=4.9
+pytest>=7.0

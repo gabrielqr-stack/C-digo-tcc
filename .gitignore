@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Outputs (não versionados; gerados pela pipeline)
+outputs/
+*.png
+*.pdf
+*.pptx
+*.xlsx
+*.csv
+
+# Logs e temporários
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+_tmp_*.py
+
+# Notebooks com outputs
+*.ipynb
